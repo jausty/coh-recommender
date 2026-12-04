@@ -1,0 +1,11 @@
+{
+  "thresholds": [0.3, 0.5, 0.7],
+  "relevance_weights": [0.5, 0.75, 0.9, 1.0],
+  "seeds": [42, 123, 2026],
+  "demo_seed": 42,
+  "variants": ["learned", "raw"],
+  "precision_retention_target": 0.95,
+  "relative_diversity_gain_target": 0.1,
+  "zero_baseline_absolute_diversity_gain": 0.1,
+  "motivation": "Keep stage 4 hybrid weights and snapshots fixed. Tune one-pass MMR only on validation, with no simulated session activity in offline comparisons. Prefer meeting both project targets; if impossible, maximize diversity within the precision floor and report target unmet."
+}

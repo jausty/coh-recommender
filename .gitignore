@@ -1,0 +1,24 @@
+# Local runtime and generated project data
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.cache/
+data/
+artifacts/
+outputs/
+build/
+dist/
+# Private settings and academic documents
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.docx
+*.pdf
+*.zip
+.DS_Store
+Thumbs.db

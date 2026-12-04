@@ -1,0 +1,45 @@
+{
+  "alpha": 0.75,
+  "daemon": {
+    "learned": {
+      "enabled": true,
+      "relevance_weight": 0.5,
+      "threshold": 0.5
+    },
+    "raw": {
+      "enabled": true,
+      "relevance_weight": 0.75,
+      "threshold": 0.5
+    }
+  },
+  "encoder": {
+    "config": {
+      "dimensions": 4,
+      "hidden": 12,
+      "learning_rate": 0.01,
+      "loss_mode": "balanced",
+      "positive_weight_cap": 20.0,
+      "seed": 42,
+      "weight_decay": 0.0001
+    },
+    "epochs": 300
+  },
+  "expected_checkpoint_sha256": {
+    "encoder": "e3aeebc1c38e7b0c944fe130011de2364efd1850c47d30fd44b2f4311bb5bb01",
+    "mf": "2d55af8239226a5d4f29f52b790150036c55f1d39e7204e8407adbad7f53df84"
+  },
+  "mf": {
+    "config": {
+      "batch_size": 256,
+      "factors": 16,
+      "learning_rate": 0.02,
+      "regularization": 0.02,
+      "seed": 42
+    },
+    "epochs": 10
+  },
+  "prepared_sha256": {
+    "movies.json": "b8787759a25e74652bf989bbd903774cc2de19b5cde8e13c94e13079f8bdc478",
+    "train.csv": "b4658cb4c83eba52347a79c77d1497d572045da6ac55a3c7c8eb91567027fcb4"
+  }
+}

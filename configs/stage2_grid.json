@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "factors": [16, 32],
+  "learning_rates": [0.01, 0.02],
+  "regularization": 0.02,
+  "batch_size": 256,
+  "checkpoints": [10, 25, 50],
+  "seeds": [42, 123, 2026],
+  "selection": "mean precision_at_10 desc, mean recall_at_10 desc, mean warm RMSE asc, factors asc, learning_rate asc, epochs asc",
+  "demo_seed": 42
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "dimensions": [4, 8],
+  "hidden": 12,
+  "learning_rates": [0.003, 0.01],
+  "weight_decay": 0.0001,
+  "checkpoints": [50, 150, 300],
+  "seeds": [42, 123, 2026],
+  "demo_seed": 42,
+  "selection": "mean precision_at_10 desc, mean recall_at_10 desc, dimensions asc, learning_rate asc, epochs asc"
+}

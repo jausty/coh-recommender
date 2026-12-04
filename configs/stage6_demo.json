@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "intent_default": "none",
+  "intent_strength_default": 0.25,
+  "intent_strength_maximum": 0.5,
+  "intent_prototype": "mean unnormalized content vectors of train-observed items containing the selected genre",
+  "profile_blend": "(1-strength)*unit_history_profile + strength*unit_genre_centroid",
+  "conflicting_ban_policy": "reject contradictory genre discovery and genre ban without serving a list",
+  "session_policy": "browser-session memory, separated by profile; serve only on explicit generation",
+  "offline_evaluation_context": "none; intent is a demonstration feature, not a newly tuned evaluation configuration",
+  "interface_language": "English",
+  "study_guide_language": "Portuguese"
+}
